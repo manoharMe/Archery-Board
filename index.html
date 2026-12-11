@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            height: 150px;
+            width: 100%;
+            display: flex;
+            gap: 30px;
+
+        }
+        .box{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100px;
+            width: 300px;
+            background-color: rgb(219, 38, 225);
+        }
+        @media(max-width:600px){
+            .container{
+                height: 500px;
+                flex-wrap: wrap;
+                background-color: blanchedalmond;
+                gap: 20px;
+                justify-content: space-evenly;
+                
+                
+            }
+        }
+        @media(max-width:600px){
+            .box{
+                width: 40%;
+                height: 150px;
+                background-color: brown;
+
+            }
+        }
+        @media(max-width:768px) and (min-width:601px){
+            .container{
+                height: 500px;
+                flex-wrap: wrap;
+                gap: 20px;
+                justify-content: space-evenly;
+            }
+        }
+
+        @media(max-width:768px) and (min-width:601px){
+            .box{
+                width: 30%;
+                height: 120px;
+                background-color: chartreuse;
+                
+            }
+        }
+
+        .archery{
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(yellow 0% 20%,red 20% 40%,blue 40% 60%,orange 80% 100%)
+
+        }
+
+        .rainbow{
+            height: 200px;
+            width: 300px;
+            border-radius: 150px 150px 0 0;
+            background: radial-gradient(
+                circle at bottom,
+                white 0% 20%,
+                violet 20% 30%,
+                indigo 30% 40%,
+                blue 40% 50%,
+                green 50% 60%,
+                yellow 60% 70%,
+                orange 70% 80%,
+                red 80% 100%,
+                transparent 90%)
+            }
+        /* red, orange, yellow, green, blue, indigo, and violet */
+
+    </style>
+</head>
+<body>
+    <h2>Media Query:</h2>
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+        
+    </div>
+    
+    <h2>Archery Board:</h2>    
+    <div class="archery"></div>
+    
+    <h2>Rainbow:</h2>
+    <div class="rainbow">
+        <div class="inner"></div>
+    </div>
+</body>
+</html>
